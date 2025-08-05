@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question14</title>
+</head>
+<body>
+    <script>
+        /*
+        Implement a JavaScript program which changes the background colour of the html
+        page every 10 seconds. Hint: use the body element.
+        */
+        function changeBackgroundColor() {
+            const colors = ['red', 'blue', 'green', 'yellow', 'purple', 'orange'];
+            let currentIndex = 0;
+
+            setInterval(() => {
+                document.body.style.backgroundColor = colors[currentIndex];
+                currentIndex = (currentIndex + 1) % colors.length;
+            }, 5000);
+        }
+     
+
+    </script>
+</body>
+</html>
