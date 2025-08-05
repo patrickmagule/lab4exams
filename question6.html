@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question6</title>
+</head>
+<body>
+    <script>
+        //program to implement break and continue statements include a comment explaining their use
+        for (let i = 1; i <= 10; i++) {
+            if (i === 5) {
+                console.log("Skipping number 5");
+                continue; // Skip the rest of the loop when i is 5
+            }
+            if (i === 8) {
+                console.log("Breaking at number 8");
+                break; // Exit the loop when i is 8
+            }
+            console.log("Number:", i);
+        }
+    </script>
+    
+</body>
+</html>
