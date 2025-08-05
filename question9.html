@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question9</title>
+</head>
+<body>
+    <script>
+        /*
+        Implement a JavaScript function that receives a sentence (string) and returns the
+    total number of vowels (a, e, i, o, u) it contains. For example, if the input is "Hello
+    World" the result should be 3.
+        */
+        function countVowels(sentence) {
+          
+            const vowelRegex = /[aeiou]/gi;
+            
+            const matches = sentence.match(vowelRegex);
+            return matches ? matches.length : 0;
+        }
+
+    </script>
+    
+</body>
+</html>
